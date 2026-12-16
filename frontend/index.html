@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,11 +11,12 @@
     <div class="card">
 
         <div class="profile-img">
-            <img src="images.jpg" alt="Sheru Bhai">
+            <img src="images.jpg" alt="Sheru Bhai" id="user-image">
         </div>
 
-        <h2>Sheru Bhaii</h2>
-        <p class="role">Male | Legend 😎</p>
+        <h2 id="user-name">Sheru Bhaii</h2>
+
+        <p class="role" id="user-gender">Male | Legend 😎</p>
 
         <p class="description">
             Living life with confidence.
@@ -24,8 +24,8 @@
         </p>
 
         <div class="buttons">
-            <button class="toggle-btn">Toggle User</button>
-            <button class="follow-btn">Bhaii</button>
+            <button class="toggle-btn" onclick="toggleUser()">Toggle User</button>
+            <button class="follow-btn" onclick="randomUser()">Bhaii</button>
         </div>
 
     </div>
