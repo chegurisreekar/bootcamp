@@ -12,7 +12,50 @@ body {
     align-items: center;
     background: linear-gradient(135deg, #667eea, #ffffff);
     font-family: Arial, sans-serif;
+    padding-top: 72px;
 }
+
+/* Navigation Bar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 72px;
+    padding: 0 24px;
+    background: linear-gradient(110deg, #242b64, #5142a6 55%, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+    box-shadow: 0 8px 24px rgba(27, 24, 76, 0.24);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.navbar a {
+    color: rgba(255, 255, 255, 0.88);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 11px 16px;
+    border-radius: 999px;
+    white-space: nowrap;
+    transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-1px);
+}
+
+.navbar a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
 
 /* Main Card */
 .card {
@@ -33,8 +76,6 @@ body {
 }
 
 /* Profile Image */
-
-/* Square Profile Image */
 .profile-img {
     width: 280px;
     height: 360px;
@@ -49,7 +90,6 @@ body {
     height: 100%;
     border-radius: 10px;
     object-fit: cover;
-    /* border: 4px solid white; */
 }
 
 /* Name */
@@ -105,4 +145,29 @@ button {
 button:hover {
     transform: scale(1.08);
     opacity: 0.9;
+}
+
+
+/* Responsive Navbar */
+@media (max-width: 750px) {
+    .navbar {
+        gap: 4px;
+        padding: 0 12px;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 10px 12px;
+    }
+
+    .card {
+        width: 90%;
+        height: auto;
+    }
+
+    .profile-img {
+        max-width: 100%;
+    }
 }
